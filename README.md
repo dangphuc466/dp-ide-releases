@@ -9,7 +9,7 @@ This repository distributes official Windows builds of DP IDE. The application s
 - [Latest official release](https://github.com/dangphuc466/dp-ide-releases/releases/latest)
 - [All releases](https://github.com/dangphuc466/dp-ide-releases/releases)
 
-**Status:** Preparing the first official installer. No stable installer is published yet.
+**Status:** [DP IDE 1.0.1 — Update 1: Compiler Hotfix](https://github.com/dangphuc466/dp-ide-releases/releases/tag/v1.0.1) is available for Windows x64. Compiler is included; use a short installation path.
 
 ## Update mechanism
 
@@ -23,6 +23,6 @@ The manifest is deliberately marked as `published: false` until the Windows inst
 2. Compute SHA-256 for the exact installer file.
 3. Create a release with tag `vX.Y.Z` and upload the installer as a release asset.
 4. Edit `latest.json`: set `version`, `download_url`, `sha256`, `notes_url`, `size_bytes`, `published: true`.
-5. Check that the update dialog correctly detects the release and validates the downloaded file.
+5. Check that the update dialog detects the release. Verify the installer checksum against the GitHub release digest.
 
 **Important:** Never commit database passwords, service-role keys, user information, or application source ZIP archives to this public repository.
