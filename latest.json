@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "product": "DP IDE",
+  "channel": "stable",
+  "published": false,
+  "version": null,
+  "tag": null,
+  "release_title": "DP IDE 1.0 — The New Beginning",
+  "download_url": null,
+  "sha256": null,
+  "size_bytes": null,
+  "notes_url": null,
+  "minimum_supported_version": null,
+  "mandatory": false,
+  "message": "The first official installer is being prepared. No update is available yet."
+}
