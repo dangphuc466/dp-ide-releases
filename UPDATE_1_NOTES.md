@@ -16,6 +16,13 @@ Welcome to DP IDE, a customizable C++ coding workspace.
 - **Update & rewards:** Changelog, Check for Update and Update 1-exclusive Astral Eclipse selection effect (redeemable from the app).
 - **Performance:** Reduced unnecessary rendering and background activity; animations remain optional.
 
-> These notes describe planned Update 1 content. Official distribution is pending final installer testing. Features should be confirmed against the release candidate before publication.
+## Compiler Hotfix — 1.0.1
+
+- Bundled MinGW-w64 GCC/G++ 15.1.0 for offline C++ compilation.
+- Compiler auto-detection and manual selection under Build → Compiler.
+- No changes to the Windows system PATH.
+- Existing Update 1 features remain unchanged.
+
+[Get the Windows x64 installer](https://github.com/dangphuc466/dp-ide-releases/releases/tag/v1.0.1). Close DP IDE before installing; choose a short installation path. This is a compiler hotfix, not Update 1.1.
 
 DP IDE — *Code Beyond Limits.*
