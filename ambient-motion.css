@@ -100,3 +100,23 @@ body[data-theme="light"] .ambient-background:after{
  radial-gradient(ellipse 15% 3% at 34% 78%,#ffffffdf 22%,transparent 78%),
  radial-gradient(ellipse 11% 3% at 92% 84%,#ffffffcb 20%,transparent 80%);
 }
+
+/* Responsive buttons and wiki interactions. */
+.btn,.gallery-arrow,.theme-toggle{
+ transition:transform .2s ease,box-shadow .2s ease,filter .2s ease,background .2s ease;
+}
+.btn:hover,.gallery-arrow:hover,.theme-toggle:hover{transform:translateY(-3px);filter:brightness(1.08)}
+.btn:active,.gallery-arrow:active,.theme-toggle:active{transform:translateY(2px) scale(.98)}
+.btn:focus-visible,.gallery-arrow:focus-visible,.theme-toggle:focus-visible,.wiki-item summary:focus-visible{
+ outline:2px solid #668de1;outline-offset:3px;
+}
+.wiki-item{transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.wiki-item:hover{transform:translateX(4px);box-shadow:0 8px 22px #526a9622}
+.wiki-item summary:after{transition:transform .25s ease,background .25s ease,color .25s ease}
+.wiki-item details[open] summary:after{transform:rotate(45deg);background:#80ded62b;color:#198b84}
+.wiki-item details[open] .wiki-answer{animation:wikiAnswerRise .25s ease-out both}
+@keyframes wikiAnswerRise{from{opacity:0;transform:translateY(-7px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){
+ .wiki-item details[open] .wiki-answer{animation:none}
+ .btn,.gallery-arrow,.theme-toggle,.wiki-item,.wiki-item summary:after{transition:none}
+}
