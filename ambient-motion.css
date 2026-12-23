@@ -14,3 +14,35 @@ body[data-theme="light"] .ambient-background{opacity:1;background:radial-gradien
 body[data-theme="light"] .ambient-background:before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 190deg at 94% -5%,#fff7cf45 0deg 5deg,transparent 6deg 18deg);opacity:.65}
 body[data-theme="light"] .ambient-background:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 16% 7% at 12% 22%,#ffffffbc 10%,transparent 100%),radial-gradient(ellipse 20% 8% at 33% 70%,#ffffff9e 10%,transparent 100%),radial-gradient(ellipse 17% 7% at 77% 53%,#ffffffaa 10%,transparent 100%),radial-gradient(ellipse 18% 9% at 92% 85%,#ffffff9c 10%,transparent 100%)}
 body[data-theme="light"] .ambient-starfield,body[data-theme="light"] .sky-star{display:none}
+
+/* Light theme: soft daylight, subtle clouds, readable controls. */
+body[data-theme="light"] .ambient-background{
+ background:
+ radial-gradient(ellipse 48% 38% at 90% 2%,rgba(255,246,211,.72),transparent 75%),
+ radial-gradient(ellipse 55% 42% at 6% 52%,rgba(193,226,255,.58),transparent 76%),
+ linear-gradient(150deg,#f6faff 0%,#e9f2ff 48%,#f1efff 100%);
+}
+body[data-theme="light"] .ambient-background:before{
+ background:linear-gradient(130deg,transparent 44%,rgba(255,253,232,.20) 52%,transparent 60%);
+ opacity:1;
+}
+body[data-theme="light"] .ambient-background:after{
+ background:
+ radial-gradient(ellipse 22% 7% at 17% 20%,rgba(255,255,255,.65),transparent 76%),
+ radial-gradient(ellipse 25% 8% at 72% 35%,rgba(255,255,255,.50),transparent 78%),
+ radial-gradient(ellipse 27% 8% at 35% 78%,rgba(255,255,255,.55),transparent 78%);
+}
+body[data-theme="light"] .hero .actions a.btn:not(.primary){
+ color:#fff;
+ background:linear-gradient(145deg,#263956,#17243c);
+ border-color:#526b91;
+ box-shadow:inset 0 1px #ffffff26,0 4px 0 #101a2c,0 10px 24px #24395833;
+}
+body[data-theme="light"] .hero .actions a.btn:not(.primary):hover{
+ color:#fff;
+ background:linear-gradient(145deg,#344d73,#1d304f);
+}
+body[data-theme="light"] .hero .note,body[data-theme="light"] .hero .note b{color:#52647b}
+body[data-theme="light"] .hero h1 .grad{
+ background-image:linear-gradient(100deg,#176b80,#258e99,#7652b6);
+}
