@@ -81,3 +81,22 @@ body[data-theme="light"] .ambient-background:after{
 }
 body[data-theme="light"] .chip{color:#425775}
 body[data-theme="light"] .kicker,body[data-theme="light"] .eyebrow{color:#087c78}
+
+/* Static layered clouds for the daytime sky. */
+body[data-theme="light"] .ambient-background:after{
+ opacity:.9;
+ background:
+ radial-gradient(ellipse 5% 3.5% at 12% 20%,#fff 30%,transparent 76%),
+ radial-gradient(ellipse 7% 5% at 17% 18%,#fff 20%,transparent 76%),
+ radial-gradient(ellipse 8% 4% at 22% 21%,#ffffffef 25%,transparent 77%),
+ radial-gradient(ellipse 11% 3% at 17% 23%,#ffffffed 22%,transparent 78%),
+ radial-gradient(ellipse 5% 3.4% at 69% 43%,#ffffffeb 28%,transparent 78%),
+ radial-gradient(ellipse 8% 5% at 75% 41%,#ffffffed 20%,transparent 77%),
+ radial-gradient(ellipse 7% 3.5% at 81% 44%,#fffffff0 23%,transparent 77%),
+ radial-gradient(ellipse 13% 3% at 75% 46%,#ffffffdc 22%,transparent 78%),
+ radial-gradient(ellipse 7% 4% at 27% 75%,#fffffff0 22%,transparent 78%),
+ radial-gradient(ellipse 8% 5% at 34% 73%,#fff 20%,transparent 78%),
+ radial-gradient(ellipse 8% 4% at 41% 76%,#ffffffed 22%,transparent 78%),
+ radial-gradient(ellipse 15% 3% at 34% 78%,#ffffffdf 22%,transparent 78%),
+ radial-gradient(ellipse 11% 3% at 92% 84%,#ffffffcb 20%,transparent 80%);
+}
