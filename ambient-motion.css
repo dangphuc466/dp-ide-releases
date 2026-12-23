@@ -46,3 +46,38 @@ body[data-theme="light"] .hero .note,body[data-theme="light"] .hero .note b{colo
 body[data-theme="light"] .hero h1 .grad{
  background-image:linear-gradient(100deg,#176b80,#258e99,#7652b6);
 }
+
+/* Light theme: daylight and legible action buttons throughout the page. */
+body[data-theme="light"] .btn:not(.primary){
+ color:#fff;
+ background:linear-gradient(145deg,#263956,#17243c);
+ border-color:#526b91;
+ box-shadow:inset 0 1px #ffffff26,0 4px 0 #101a2c,0 10px 24px #24395833;
+}
+body[data-theme="light"] .btn:not(.primary):hover,
+body[data-theme="light"] .btn:not(.primary):focus-visible{
+ color:#fff;
+ background:linear-gradient(145deg,#344d73,#1d304f);
+}
+body[data-theme="light"] .ambient-background{
+ background:
+ radial-gradient(ellipse 48% 42% at 93% 2%,rgba(255,225,152,.66),transparent 73%),
+ radial-gradient(ellipse 48% 50% at 5% 70%,rgba(187,222,255,.62),transparent 76%),
+ radial-gradient(ellipse 34% 28% at 62% 55%,rgba(216,202,255,.32),transparent 78%),
+ linear-gradient(150deg,#f5faff 0%,#e5f1ff 48%,#f5efff 100%);
+}
+body[data-theme="light"] .ambient-background:before{
+ background:
+ repeating-conic-gradient(from 213deg at 92% -10%,rgba(255,245,208,.28) 0deg 4deg,transparent 7deg 20deg),
+ linear-gradient(132deg,transparent 32%,rgba(255,198,202,.09) 40%,rgba(255,222,155,.14) 46%,rgba(182,244,222,.14) 52%,rgba(185,211,255,.16) 58%,rgba(223,196,255,.10) 64%,transparent 72%);
+ opacity:1;
+}
+body[data-theme="light"] .ambient-background:after{
+ background:
+ radial-gradient(ellipse 21% 8% at 16% 26%,rgba(255,255,255,.76) 5%,transparent 77%),
+ radial-gradient(ellipse 17% 6% at 29% 23%,rgba(255,255,255,.58) 5%,transparent 78%),
+ radial-gradient(ellipse 24% 9% at 79% 49%,rgba(255,255,255,.58) 5%,transparent 78%),
+ radial-gradient(ellipse 26% 8% at 36% 80%,rgba(255,255,255,.60) 5%,transparent 78%);
+}
+body[data-theme="light"] .chip{color:#425775}
+body[data-theme="light"] .kicker,body[data-theme="light"] .eyebrow{color:#087c78}
