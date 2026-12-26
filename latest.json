@@ -12,6 +12,7 @@
   "notes_url": "https://github.com/dangphuc466/dp-ide-releases/releases/tag/v1.0.4",
   "minimum_supported_version": null,
   "mandatory": false,
-  "message": "DP IDE 1.0.4 is available.",
-  "notes": "Đồng bộ tài khoản và hiệu ứng; đồng bộ tab C++ tùy chọn; Data Structure Lab với 12 cấu trúc; tùy chỉnh font, chữ đậm và giãn dòng; Check for Update có thông tin tiến độ và SHA-256; thông báo nhỏ khi bấm mục khóa và sửa Enter trong Account."
+  "message": "DP IDE 1.0.4 Revision 07 is available.",
+  "notes": "Đồng bộ tài khoản và hiệu ứng; đồng bộ tab C++ tùy chọn; Data Structure Lab với 12 cấu trúc; tùy chỉnh font, chữ đậm và giãn dòng; Check for Update có thông tin tiến độ và SHA-256; thông báo nhỏ khi bấm mục khóa và sửa Enter trong Account.",
+  "build_revision": 7
 }
