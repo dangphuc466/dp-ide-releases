@@ -25,4 +25,14 @@ Welcome to DP IDE, a customizable C++ coding workspace.
 
 [Get the Windows x64 installer](https://github.com/dangphuc466/dp-ide-releases/releases/tag/v1.0.1). Close DP IDE before installing; choose a short installation path. This is a compiler hotfix, not Update 1.1.
 
+## DP IDE 1.0.4 — Đồng bộ và Data Structure Lab (Revision 07)
+
+- Đồng bộ tài khoản và thiết lập hiệu ứng; đồng bộ tab C++ tùy chọn (mặc định tắt).
+- Data Structure Lab với 12 cấu trúc dữ liệu, sơ đồ động và hướng dẫn.
+- Tùy chỉnh font, chữ đậm và giãn dòng editor.
+- Check for Update hiển thị thông tin tiến độ và kiểm tra SHA-256.
+- Thông báo nhỏ có hiệu ứng cho mục khóa; sửa lỗi Enter trong Account.
+
+[Release notes và bộ cài Windows x64](https://github.com/dangphuc466/dp-ide-releases/releases/tag/v1.0.4).
+
 DP IDE — *Code Beyond Limits.*
