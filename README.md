@@ -9,7 +9,7 @@ This repository distributes official Windows builds of DP IDE. The application s
 - [Latest official release](https://github.com/dangphuc466/dp-ide-releases/releases/latest)
 - [All releases](https://github.com/dangphuc466/dp-ide-releases/releases)
 
-**Status:** [DP IDE 1.0.1 — Update 1: Compiler Hotfix](https://github.com/dangphuc466/dp-ide-releases/releases/tag/v1.0.1) is available for Windows x64. Compiler is included; use a short installation path.
+**Status:** [DP IDE 1.0.4 — Đồng bộ và Data Structure Lab](https://github.com/dangphuc466/dp-ide-releases/releases/tag/v1.0.4) (Revision 07) is available for Windows x64. Compiler is included; use a short installation path.
 
 ## Update mechanism
 
