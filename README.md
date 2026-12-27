@@ -9,11 +9,11 @@ This repository distributes official Windows builds of DP IDE. The application s
 - [Latest official release](https://github.com/dangphuc466/dp-ide-releases/releases/latest)
 - [All releases](https://github.com/dangphuc466/dp-ide-releases/releases)
 
-**Status:** [DP IDE 1.0.4 — Đồng bộ và Data Structure Lab](https://github.com/dangphuc466/dp-ide-releases/releases/tag/v1.0.4) (Revision 07) is available for Windows x64. Compiler is included; use a short installation path.
+**Status:** [DP IDE 1.0.9 — Cursor Refinement](https://github.com/dangphuc466/dp-ide-releases/releases/tag/v1.0.9) (Revision 02) is available for Windows x64. [Download the installer](https://github.com/dangphuc466/dp-ide-releases/releases/download/v1.0.9/DP_IDE_1.0.9_r02_Setup.exe) with MinGW and clangd included. Use a short installation path.
 
 ## Update mechanism
 
-The app checks the publicly available [latest.json](./latest.json) manifest, compares the semantic version, and displays the release notes and download option when a newer supported version is available.
+The app checks the publicly available [latest.json](./latest.json) manifest, compares the semantic version and build revision, and displays the release notes and download option when a newer supported version is available.
 
 The manifest is deliberately marked as `published: false` until the Windows installer is packaged and verified. Clients must not offer downloads unless `published` is `true`, the HTTPS URL is valid, and a SHA-256 checksum is provided.
 
